@@ -128,9 +128,10 @@ div#video > iframe {
 }
 
 div.droids {
-    min-width: 350px;
+    min-width: 300px;
     max-width: 800px;
     margin: auto;
+    overflow: hidden;
 }
 div.drods {
     max-width: 350px;
